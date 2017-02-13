@@ -1,5 +1,5 @@
 
-## 0.2.0: Intermediate release
+## 0.2.1: Intermediate release
 
 * Reimplementation of the plug-in without JUnit plug-in dependency
 * Uses JSON as an input
