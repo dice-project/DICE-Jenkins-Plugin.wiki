@@ -20,7 +20,7 @@ values. The following is a valid example of a result that the plug-in can use:
 * Fill in the **Path to results** field with the expected path of the results
   of the project, e.g., `results/metrics.json`.
 
-![DICE Post-build action](https://github.com/dice-project/DICE-Deployment-Service/raw/master/doc/images/DICEPostBuildAction.png)
+![DICE Post-build action](https://github.com/dice-project/DICE-Jenkins-Plugin/raw/master/doc/images/DICEPostBuildAction.png)
 
 ## Viewing metrics history
 
@@ -31,10 +31,10 @@ The DICE Jenkins plug-in stores the metrics for each build.
 By opening the page of the project's status, we can see a chart showing the
 metric values for the past builds:
 
-![Project status](https://github.com/dice-project/DICE-Deployment-Service/raw/master/doc/images/DICEProjectStatus.png)
+![Project status](https://github.com/dice-project/DICE-Jenkins-Plugin/raw/master/doc/images/DICEProjectStatus.png)
 
 A more detailed history view is available by clicking on the **DICE graph**
 link from the left-side navigation. This view shows a bigger chart and a table
 of the history:
 
-![Quality Testing History](https://github.com/dice-project/DICE-Deployment-Service/raw/master/doc/images/DICEQualityTestingHistory.png)
+![Quality Testing History](https://github.com/dice-project/DICE-Jenkins-Plugin/raw/master/doc/images/DICEQualityTestingHistory.png)
